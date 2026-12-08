@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 16625637,
       "digest": "sha256:a2fe69ba7bfc9902a5d59a3c1674bcffbea9f3952279872c6bff7fd4c4ccb5b8",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-11-30T09:04:41Z",
       "updated_at": "2026-11-30T09:04:42Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:e6f39bb450f128857736c33430582e5da8177287dc19d3a91fc43a399a91e48b",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-30T09:04:41Z",
       "updated_at": "2026-11-30T09:04:41Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 18551340,
       "digest": "sha256:33445c776fcbc562e75251480218641ea4d00dbbfa9b775187c2a1627f7247de",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T09:03:38Z",
       "updated_at": "2026-11-30T09:03:39Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:f02e2a5f7a1f05e8ba555d3c66544f7c00296f129f1ed1c36c0ea795640d4be4",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-30T09:03:38Z",
       "updated_at": "2026-11-30T09:03:38Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 16899489,
       "digest": "sha256:adf97bb20633cfac2704fb7c899e43720b7e0a79b5b92cf3e4f7c3ce005a64f6",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-11-30T09:07:03Z",
       "updated_at": "2026-11-30T09:07:05Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-apple-darwin.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 22000056,
       "digest": "sha256:79e80db6f723ed809f7d6b440813cedc712877dc69c75cb6ed8e99a4c2a62e52",
-      "download_count": 56,
+      "download_count": 58,
       "created_at": "2026-11-30T09:04:41Z",
       "updated_at": "2026-11-30T09:04:42Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 22204146,
       "digest": "sha256:f58c1efd16944f49ff3bf7468c70b884155574700c02ee769caff44f439db05b",
-      "download_count": 120,
+      "download_count": 143,
       "created_at": "2026-11-30T09:04:13Z",
       "updated_at": "2026-11-30T09:04:14Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:d799a578d52e8802fedab4e8535451a1615b074828fcb2b6e46bda2b7a0859bd",
-      "download_count": 113,
+      "download_count": 131,
       "created_at": "2026-11-30T09:04:13Z",
       "updated_at": "2026-11-30T09:04:14Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256"
