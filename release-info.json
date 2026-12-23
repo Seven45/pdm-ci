@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 16627543,
       "digest": "sha256:9c49dbd0853ccfcca2d96e8ac47e4e5aae2bce6fe56554b1b80133f3d83b97e5",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T04:45:50Z",
       "updated_at": "2026-12-22T04:45:51Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 18553177,
       "digest": "sha256:29ffcd79b664fe90562691c958423d3292fda0955ff19f9e9726464d54f33ecb",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-22T04:44:20Z",
       "updated_at": "2026-12-22T04:44:21Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 16900669,
       "digest": "sha256:25d82e06e94d50d0cbab7febdc1abe2da4e589788128cdb75a1257ec7c882c8f",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T04:46:30Z",
       "updated_at": "2026-12-22T04:46:32Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-apple-darwin.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 22000668,
       "digest": "sha256:d27e28bddfae374962256268babbb575a7e229e1b04cff16e8fc9831b5ac3804",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-22T04:46:24Z",
       "updated_at": "2026-12-22T04:46:26Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:9f3ffced3c1fec47eb64a259ec6b876120556be710f21c6decb54b43d1f8fc2c",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-22T04:46:24Z",
       "updated_at": "2026-12-22T04:46:24Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 22206198,
       "digest": "sha256:de95fcdb39684377db01cf4c53f5b2882adca7b948cb0d5e9f997562b79ab9f1",
-      "download_count": 15,
+      "download_count": 34,
       "created_at": "2026-12-22T04:44:20Z",
       "updated_at": "2026-12-22T04:44:21Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:d94265379bfb4922d7e6d86f89f90349812e08c81d1a6166e7651e6101679653",
-      "download_count": 15,
+      "download_count": 27,
       "created_at": "2026-12-22T04:44:20Z",
       "updated_at": "2026-12-22T04:44:20Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-unknown-linux-gnu.tar.gz.sha256"
