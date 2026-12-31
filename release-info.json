@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 16631026,
       "digest": "sha256:55d9a5fa4a9b76ead0acc4d4f53b1b0cd1642a3ea5acd842bb37c7fce414f161",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-29T07:18:57Z",
       "updated_at": "2026-12-29T07:18:58Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.1/pdm-2.30.1-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:b9f308e36478fe07cc4ea3b68f56e20c9128e0728aa65f0c3c41896ec716d560",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-29T07:18:57Z",
       "updated_at": "2026-12-29T07:18:57Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.1/pdm-2.30.1-aarch64-apple-darwin.tar.gz.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:5cab04ae2347fb98a20cd268055fe509883735e48cff8f85df202834d512e358",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-29T07:18:29Z",
       "updated_at": "2026-12-29T07:18:29Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.1/pdm-2.30.1-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 22005671,
       "digest": "sha256:9761b8103a53eba3c861c6fdfc646abb0d76185ae6717af6d9d70ff40420e051",
-      "download_count": 38,
+      "download_count": 58,
       "created_at": "2026-12-29T07:20:10Z",
       "updated_at": "2026-12-29T07:20:12Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.1/pdm-2.30.1-x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 22208294,
       "digest": "sha256:b8ce143bff653438b20ef5d6b1b340abec2fede47f05303bfd90c867a6990cd1",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-29T07:18:43Z",
       "updated_at": "2026-12-29T07:18:45Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.1/pdm-2.30.1-x86_64-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:d96d79f3f5ddcfa12d17d8a93e55af3e32aaff89d533575774e3caae31f65609",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-29T07:18:43Z",
       "updated_at": "2026-12-29T07:18:44Z",
       "browser_download_url": "https://github.com/pdm-project/pdm/releases/download/2.30.1/pdm-2.30.1-x86_64-unknown-linux-gnu.tar.gz.sha256"
